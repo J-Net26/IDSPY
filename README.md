@@ -40,3 +40,8 @@ First, go to https://www.unb.ca/cic/datasets/ids-2017.html to download the datab
 9. Select Option 1 to run the initial analysis. Choose your preferred row limit and learning settings, and when it asks for the path to the CSV, paste the copied path (without extra quotes if needed).
 10. The live progress counter will track the rows and notify you when it is finished, and you can then view the summary on screen or navigate to the other menu options to inspect specific alerts, review uncertain flags, and see past sessions and reports.
 11. Lastly, you can exit at any time, and for each completed run, you can review the exported .txt version inside the reports/ folder within the project directory.
+
+## Results 
+
+<img width="530" height="241" alt="Screenshot 2026-11-27 at 6 00 26 PM" src="https://github.com/user-attachments/assets/0b32502b-2215-447a-88d4-f41c36611c35" />
+
