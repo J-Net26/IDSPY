@@ -48,5 +48,6 @@ First, go to https://www.unb.ca/cic/datasets/ids-2017.html to download the datab
    python3 benchmark_baseline.py
 
 
-<img width="530" height="241" alt="Screenshot 2026-11-27 at 6 00 26 PM" src="https://github.com/user-attachments/assets/0b32502b-2215-447a-88d4-f41c36611c35" />
+<img width="359" height="311" alt="Screenshot 2026-12-01 at 5 10 32 PM" src="https://github.com/user-attachments/assets/e991cbe6-9ef1-41f0-ae8b-af3d0c22c215" />
+
 
