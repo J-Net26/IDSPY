@@ -1,0 +1,32 @@
+============================================================
+UNIVERSITY NETWORK IDS - ANALYSIS REPORT #6
+============================================================
+Generated On   : 2026-12-01 14:52:26
+Dataset Source : Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Analysis Run # : 6
+Processing Time: 10.56 seconds
+Total Model Updates to Date: 25558
+
+--- TRAFFIC CLASSIFICATION SUMMARY ---
+Total Flows Analyzed : 286467
+Confirmed Threats    : 154540
+Benign Activity      : 124643
+Uncertain (Flagged)  : 7284
+ML Weight Adjustments: 8357
+
+--- PERFORMANCE METRICS (VS. MILESTONE 2 TARGETS) ---
+Accuracy  : 98.03%  (Target: >= 85.00%)
+Recall    : 96.85%
+Precision : 99.60%
+F1-Score  : 98.20%
+FPR       : 0.49%  (Target: <= 15.00%)
+
+--- CURRENT LEARNED FEATURE WEIGHTS ---
+Bias: -0.90244
+  Destination Port        : -0.55218
+  Flow Duration           : +1.21788
+  Total Fwd Packets       : -4.69033
+  Total Backward Packets  : +0.29365
+  Flow Packets/s          : +0.79345
+  Flow Bytes/s            : -0.08009
+============================================================
